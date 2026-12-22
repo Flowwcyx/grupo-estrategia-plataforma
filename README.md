@@ -1,11 +1,11 @@
-# Grupo Estrategia · Plataforma (demostración, v2.3)
+# Grupo Estrategia · Plataforma (demostración, v2.4)
 
 Página principal del Grupo Estrategia con sus 4 empresas: Estrategia Academy, Estrategia (Gestión Alimentaria y Empresarial), Estrategia Lab y Estrategia MIP.
 
 - **Clic** en una empresa: portal de clientes.
-- **Ctrl + clic** (Cmd + clic en Mac): acceso **único** del personal «Grupo Estrategia». Cada persona ve los módulos que tiene asignados, de una o varias empresas. En el celular: mantener presionado.
+- El personal entra por un acceso único «Grupo Estrategia» (oculto en la página). Cada persona ve los módulos que tiene asignados, de una o varias empresas.
 - Al cambiar de empresa dentro del panel, el color de la nueva empresa explota en la pantalla: MIP violeta, Academy verde, Estrategia azul, Lab celeste.
-- Base de clientes del grupo con el color de la empresa a la que pertenece cada cliente; si tiene varios servicios, sus colores se mezclan.
+- Base de clientes del grupo con el color de la empresa a la que pertenece cada cliente; cada servicio se muestra con el color de su empresa, por separado.
 - Estrategia MIP es el portal completo; Academy, Estrategia y Lab son paneles de demostración.
 
 **Todos los datos son ficticios.** Las cuentas de prueba (clave `123`) y los permisos se revisan en el navegador: es una simulación, no un sistema con acceso seguro.

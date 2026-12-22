@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Grupo Estrategia · Plataforma</title>
+  <script>
+    // Selecciona el tema antes de mostrar el portal para evitar destellos.
+    (() => {
+      let tema;
+      try { tema = localStorage.getItem("mip-apariencia"); } catch {}
+      document.documentElement.dataset.theme = ["dark", "light"].includes(tema)
+        ? tema : (window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })();
+  </script>
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./index-2etlLHG8.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-BAovhVNh.css">
+</head>
+<body>
+  <div id="root"><div class="boot">Cargando Grupo Estrategia…</div></div>
+  <noscript>Activa JavaScript para abrir el portal.</noscript>
+  <script>
+    // En pantallas pequeñas, cada celda muestra también el nombre de su columna.
+    new MutationObserver(() => {
+      for (const celda of document.querySelectorAll(".stack td:not([data-l])")) {
+        let columna = 0;
+        for (let antes = celda.previousElementSibling; antes; antes = antes.previousElementSibling) {
+          columna += antes.colSpan || 1;
+        }
+        const tabla = celda.closest("table");
+        celda.dataset.l = tabla?.rows[0]?.cells[columna]?.textContent || "";
+      }
+    }).observe(document.getElementById("root"), { childList: true, subtree: true });
+  </script>
+</body>
+</html>

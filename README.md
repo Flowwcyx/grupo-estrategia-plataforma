@@ -1,8 +1,8 @@
-# Grupo Estrategia · Plataforma (demostración, v2.6)
+# Grupo Estrategia · Plataforma (demostración, v3)
 
-Página principal del Grupo Estrategia: abre con el logo del grupo en grande y, al tocarlo, salen sus 4 empresas: Estrategia Academy, Estrategia (Gestión Alimentaria y Empresarial), Estrategia Lab y Estrategia MIP. El logo del grupo usa los colores del logo original de Estrategia (del celeste al azul).
+Página principal del Grupo Estrategia: muestra desde el inicio sus 4 empresas: Estrategia Academy, Estrategia (Gestión Alimentaria y Empresarial), Estrategia Lab y Estrategia MIP. El logo del grupo usa los colores del logo original de Estrategia (del celeste al azul).
 
-- **Clic** en una empresa: portal de clientes.
+- **Clic** en una empresa: acceso de clientes. Cada una tiene su dirección: `/?empresa=academy`, `estrategia`, `lab` o `mip`.
 - El personal entra por un acceso único «Grupo Estrategia» (oculto en la página). Cada persona ve los módulos que tiene asignados, de una o varias empresas.
 - Al cambiar de empresa dentro del panel, el color de la nueva empresa explota en la pantalla: MIP violeta, Academy verde, Estrategia azul, Lab celeste.
 - Base de clientes del grupo con el color de la empresa a la que pertenece cada cliente; cada servicio se muestra con el color de su empresa, por separado.

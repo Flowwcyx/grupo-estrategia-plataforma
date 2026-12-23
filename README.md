@@ -1,6 +1,6 @@
-# Grupo Estrategia · Plataforma (demostración, v2.5)
+# Grupo Estrategia · Plataforma (demostración, v2.6)
 
-Página principal del Grupo Estrategia: abre con el logo del grupo en grande y, al tocarlo, salen sus 4 empresas: Estrategia Academy, Estrategia (Gestión Alimentaria y Empresarial), Estrategia Lab y Estrategia MIP.
+Página principal del Grupo Estrategia: abre con el logo del grupo en grande y, al tocarlo, salen sus 4 empresas: Estrategia Academy, Estrategia (Gestión Alimentaria y Empresarial), Estrategia Lab y Estrategia MIP. El logo del grupo usa los colores del logo original de Estrategia (del celeste al azul).
 
 - **Clic** en una empresa: portal de clientes.
 - El personal entra por un acceso único «Grupo Estrategia» (oculto en la página). Cada persona ve los módulos que tiene asignados, de una o varias empresas.
